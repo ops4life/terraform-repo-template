@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.20.6](https://github.com/ops4life/terraform-repo-template/compare/v1.20.5...v1.20.6) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** grant statuses:write permission for lint-pr workflow ([#133](https://github.com/ops4life/terraform-repo-template/issues/133)) ([90b260d](https://github.com/ops4life/terraform-repo-template/commit/90b260df636eac40a60ee8bdfbe7d157630b9b69))
+
 ## [1.20.5](https://github.com/ops4life/terraform-repo-template/compare/v1.20.4...v1.20.5) (2026-12-10)
 
 
