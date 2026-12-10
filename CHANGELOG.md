@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.20.5](https://github.com/ops4life/terraform-repo-template/compare/v1.20.4...v1.20.5) (2026-12-10)
+
+
+### Bug Fixes
+
+* **ci:** migrate pull_request_target workflows to pull_request and reuse update-license branch ([#132](https://github.com/ops4life/terraform-repo-template/issues/132)) ([160c469](https://github.com/ops4life/terraform-repo-template/commit/160c469ab2eadab85cf5319b0f8a489c08293c89))
+
 ## [1.20.4](https://github.com/ops4life/terraform-repo-template/compare/v1.20.3...v1.20.4) (2026-11-26)
 
 
