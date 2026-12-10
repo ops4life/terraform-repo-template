@@ -89,5 +89,5 @@ jobs:
             [1]: https://github.com/peter-evans/create-pull-request
 
             Please review the changes for accuracy and merge if appropriate.
-          branch: update-license-${{ github.run_id }}
+          branch: update-license
           base: main
